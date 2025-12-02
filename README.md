@@ -86,10 +86,12 @@ Platform covering crops, livestock, stock, sales, planning, and real-time weathe
 ---
 
 ### 🔹 **6. Python Automation for Telecom OCS**
-Automated validation of offer changes on Online Charging System (OCS).  
-**Tech:** Python, MySQL, SOAP Web Services, Linux  
+Automated validation of offer changes on Online Charging System (OCS).
+**Tech:** Python, MySQL, SOAP Web Services, Linux
 **Repo:** *Private (Internship Project)*
+
 ---
+
 
 ## 📫 Contact
 📩 Email: malek.frikhi@esprit.tn
